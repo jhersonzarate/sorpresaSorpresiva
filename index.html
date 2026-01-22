@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 Feliz Cumpleaños Karla 💀</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Patrón de fondo Monster High -->
+    <div class="mh-pattern"></div>
+
+    <!-- Rayos decorativos -->
+    <div class="lightning lightning-left"></div>
+    <div class="lightning lightning-right"></div>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+
+        <!-- Logo/Header estilo Monster High -->
+        <header class="header">
+            <div class="skull-decoration">💀</div>
+
+            <h1 class="title">
+                <span class="title-word">Be</span>
+                <span class="title-word">Yourself</span>
+            </h1>
+
+            <h2 class="subtitle">Be Unique, Be a Monster</h2>
+
+            <div class="skull-decoration skull-flip">💀</div>
+        </header>
+
+        <!-- Sección del botón principal -->
+        <section class="main-section">
+            <button class="reveal-btn" id="revealBtn">
+                <span class="btn-icon">⚠️</span>
+                <span class="btn-text">¡No presionar. Alerta de virus!</span>
+                <span class="btn-icon">⚠️</span>
+            </button>
+        </section>
+
+        <!-- Mensaje oculto que se revela -->
+        <section class="message-container hidden" id="messageContainer">
+
+            <div class="message-card">
+
+                <!-- Decoración superior -->
+                <div class="card-decoration-top">
+                    <span class="deco-skull">💀</span>
+                    <span class="deco-heart">🖤</span>
+                    <span class="deco-skull">💀</span>
+                </div>
+
+                <!-- Encabezado del mensaje -->
+                <div class="card-header">
+                    <h2 class="message-title">¡Felices 18, Karla!</h2>
+                    <div class="age-badge">Sweet 18 💀</div>
+                </div>
+
+                <!-- Cuerpo del mensaje -->
+                <div class="card-body">
+
+                    <div class="card-body">
+                        <p class="message-text">
+                            Hoy cumples 18 añotesss y entras oficialmente a una nueva etapa.
+                            No es cualquier cumpleaños, así que tocaba hacer algo distinto,
+                            algo que se salga un poco de lo típico de lo que hago mayormente fuera de mi carrera.
+                        </p>
+
+                        <p class="message-text">
+                            Que este nuevo año venga con oportunidades, decisiones claras
+                            y experiencias que te ayuden a crecer y a descubrir hasta dónde puedes llegar.
+                            Los 18 no son el final de nada, son más bien el inicio de muchas cosas que llegarán muy pronto.
+                        </p>
+
+                        <p class="message-text">
+                            Ya sabes que eres una persona linda (pero igual te lo repito), con una personalidad que se nota desde lejos
+                            y que hace fácil conversar contigo. Además, tienes una voz muy bonita,
+                            de esas que se recuerdan sin esfuerzo.
+                        </p>
+
+                        <p class="message-text">
+                            Sigue siendo tú, con tu estilo, tus ideas y tu forma de ver el mundo.
+                            No cambies para encajar, porque precisamente eso es lo que te hace diferente
+                            y auténtica.
+                        </p>
+
+                        <p class="message-text">
+                            Estoy seguro de que tienes un gran futuro por delante.
+                            Ojalá pronto se cumpla ese sueño de convertirte en arquitecta
+                            y que todo lo que construyas lleve tu esencia y tu esfuerzo.
+                        </p>
+
+                        <div class="message-highlight">
+                            <p class="highlight-text">
+                                Feliz cumpleaños, Karla 🎉
+                            </p>
+                            <p class="highlight-subtext">
+                                Que tus 18 sean un gran comienzo
+                            </p>
+                        </div>
+
+                        <div class="signature">
+                            — De parte de alguien que es medio tonto
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- GIFs temáticos Monster High -->
+                <div class="gif-container">
+
+                    <div class="gif-wrapper">
+                        <img
+                            src="https://c.tenor.com/G__VmZ4_h4MAAAAC/tenor.gif"
+                            alt="Monster High"
+                            class="decorative-gif"
+                        >
+                        <div class="gif-frame"></div>
+                    </div>
+
+                    <div class="gif-wrapper">
+                        <img
+                            src="https://media.tenor.com/e56Iynm6eOUAAAAm/osito.webp"
+                            alt="Calavera"
+                            class="decorative-gif"
+                        >
+                        <div class="gif-frame"></div>
+                    </div>
+
+                    <div class="gif-wrapper">
+                        <img
+                            src="gif_elmoy (1).gif"
+                            alt="Celebración"
+                            class="decorative-gif"
+                        >
+                        <div class="gif-frame"></div>
+                    </div>
+
+                </div>
+
+                <!-- Decoración inferior -->
+                <div class="card-decoration-bottom">
+                    <span class="deco-bolt">⚡</span>
+                    <span class="deco-bat">🦇</span>
+                    <span class="deco-bolt">⚡</span>
+                </div>
+
+            </div>
+
+            <!-- Frase icónica -->
+            <div class="motto">
+                <p>"Freaky just got fabulous!"</p>
+            </div>
+
+        </section>
+
+        <!-- Control de música -->
+        <div class="music-control hidden" id="musicControl">
+            <button class="music-btn" id="musicBtn">
+                <span class="music-icon">🎵</span>
+                <span class="music-text">Reproducir música</span>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Audio element (opcional) -->
+    <audio id="backgroundMusic" loop>
+        <source src="cake.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
